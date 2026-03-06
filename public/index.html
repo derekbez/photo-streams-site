@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'">
+    <title>Home</title>
+    <link rel="stylesheet" href="/assets/css/reset.css">
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/layout.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/utilities.css">
+    <script src="/assets/js/theme-toggle.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-title" href="/">Photo Streams</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">Theme</button>
+      </div>
+    </header>
+    <main id="main-content" class="container">
+      <section class="page-header">
+  <h1>Photo Streams</h1>
+  <p class="muted">Chronological photo streams by genre.</p>
+</section>
+
+<section class="stream-grid" aria-label="Streams">
+  
+    <article class="stream-card">
+      <a href="/streams/birds/">
+        <img
+          src="/streams/birds/images/2026-03-03_heron.jpg"
+          alt="Cover image for Birds"
+          loading="lazy"
+          decoding="async">
+        <div class="stream-card__body">
+          <h2>Birds</h2>
+          <p>A running stream of bird photos.</p>
+          <p class="muted">3 photos</p>
+        </div>
+      </a>
+    </article>
+  
+</section>
+
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 Photo Streams</p>
+      </div>
+    </footer>
+  </body>
+</html>

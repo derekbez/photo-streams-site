@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+---
+<section class="page-header">
+  <h1>{{ stream.title }}</h1>
+  <p class="muted">{{ stream.description }}</p>
+</section>
+
+<section class="photo-grid" aria-label="Photos in {{ stream.title }}">
+  {% for photo in stream.photos %}
+    <article class="photo-card">
+      <img
+        src="/streams/{{ stream.id }}/{{ photo.file }}"
+        alt="{{ photo.caption or stream.title }}"
+        loading="lazy"
+        decoding="async"
+        width="{{ photo.width }}"
+        height="{{ photo.height }}">
+      <div class="photo-card__body">
+        <p>{{ photo.caption }}</p>
+        <p class="muted">{{ photo.date }}</p>
+      </div>
+    </article>
+  {% endfor %}
+</section>

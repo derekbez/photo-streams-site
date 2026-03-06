@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Eleventy cache
+.cache/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local

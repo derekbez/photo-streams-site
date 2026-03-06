@@ -1,0 +1,36 @@
+{
+  "id": "birds",
+  "title": "Birds",
+  "description": "A running stream of bird photos.",
+  "coverImage": "images/2026-03-03_heron.jpg",
+  "sortOrder": 1,
+  "photos": [
+    {
+      "id": "2026-03-03_heron",
+      "file": "images/2026-03-03_heron.jpg",
+      "caption": "Heron by the river",
+      "date": "2026-03-03",
+      "tags": ["heron", "river"],
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "id": "2026-03-02_robin",
+      "file": "images/2026-03-02_robin.jpg",
+      "caption": "Robin in morning light",
+      "date": "2026-03-02",
+      "tags": ["robin", "garden"],
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "id": "2026-03-01_kingfisher",
+      "file": "images/2026-03-01_kingfisher.jpg",
+      "caption": "Kingfisher at the canal",
+      "date": "2026-03-01",
+      "tags": ["kingfisher", "canal"],
+      "width": 1600,
+      "height": 1067
+    }
+  ]
+}
