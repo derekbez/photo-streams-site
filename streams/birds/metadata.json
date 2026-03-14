@@ -3,17 +3,8 @@
   "title": "Birds",
   "description": "A running stream of bird photos.",
   "coverImage": "images/2016-01-25_300px-da-vinci-vitruve-luc-viatour.jpg",
-  "sortOrder": 2,
+  "sortOrder": 1,
   "photos": [
-    {
-      "id": "2016-01-25_300px-da-vinci-vitruve-luc-viatour",
-      "file": "images/2016-01-25_300px-da-vinci-vitruve-luc-viatour.jpg",
-      "caption": "300px-Da_Vinci_Vitruve_Luc_Viatour",
-      "date": "2016-01-25",
-      "tags": [],
-      "width": 300,
-      "height": 408
-    },
     {
       "id": "2026-03-03_heron",
       "file": "images/2026-03-03_heron.jpg",
@@ -37,6 +28,24 @@
       ],
       "width": 1600,
       "height": 1067
+    },
+    {
+      "id": "2016-02-01_2012-04-14-14-01-37-3557",
+      "file": "images/2016-02-01_2012-04-14-14-01-37-3557.jpg",
+      "caption": "some photo",
+      "date": "2016-02-01",
+      "tags": [],
+      "width": 667,
+      "height": 1000
+    },
+    {
+      "id": "2016-01-25_300px-da-vinci-vitruve-luc-viatour",
+      "file": "images/2016-01-25_300px-da-vinci-vitruve-luc-viatour.jpg",
+      "caption": "300px-Da_Vinci_Vitruve_Luc_Viatour",
+      "date": "2016-01-25",
+      "tags": [],
+      "width": 300,
+      "height": 408
     }
   ]
 }
