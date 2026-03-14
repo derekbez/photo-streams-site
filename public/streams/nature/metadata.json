@@ -1,8 +1,8 @@
 {
   "id": "nature",
   "title": "Nature",
-  "description": "",
+  "description": "some natural description",
   "coverImage": "",
-  "sortOrder": 1,
+  "sortOrder": 2,
   "photos": []
 }
