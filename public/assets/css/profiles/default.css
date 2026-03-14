@@ -1,0 +1,4 @@
+/* Default profile keeps existing token behavior and serves as a stable baseline. */
+:root {
+  --profile-name: "default";
+}

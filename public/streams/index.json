@@ -3,6 +3,11 @@
     {
       "id": "birds",
       "title": "Birds",
+      "sortOrder": 2
+    },
+    {
+      "id": "nature",
+      "title": "Nature",
       "sortOrder": 1
     }
   ]

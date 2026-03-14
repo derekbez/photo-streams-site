@@ -18,6 +18,14 @@ npm run build
 
 The site output is generated into `../public`.
 
+## Template profiles
+
+Eleventy reads `PHOTO_STREAMS_TEMPLATE_PROFILE` at build time and loads profile CSS from
+`site/src/assets/css/profiles/{profile}.css`.
+
+- `default` keeps the baseline look.
+- `journal` applies a warmer editorial style.
+
 ## Data model
 
 - `streams/index.json` defines stream list and ordering.

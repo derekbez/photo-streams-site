@@ -1,0 +1,19 @@
+/* Journal profile: slightly warmer paper-like presentation for long captions. */
+:root {
+  --profile-name: "journal";
+  --color-bg: #f6f0e4;
+  --color-surface: #fffaf0;
+  --color-text: #2d2418;
+  --color-muted: #5f4b33;
+  --color-border: #d8c8ad;
+  --color-accent: #8c4f28;
+}
+
+:root[data-theme="dark"] {
+  --color-bg: #1a1510;
+  --color-surface: #2a2219;
+  --color-text: #f1dfc5;
+  --color-muted: #c9ad84;
+  --color-border: #4a3a29;
+  --color-accent: #f2a65a;
+}
